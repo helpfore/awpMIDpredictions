@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GTU PYQ - Antennas & Propagation</title>
+
+<style>
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    background: linear-gradient(135deg, #1f4037, #99f2c8);
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+    color: white;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    margin-bottom: 20px;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.02);
+}
+
+.chapter-title {
+    font-size: 22px;
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+button {
+    background: #2c7be5;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+.content { display: none; }
+
+.question {
+    padding: 8px;
+    margin: 6px 0;
+    border-left: 6px solid;
+    background: #f8f9fa;
+    border-radius: 5px;
+}
+
+/* Tags */
+.tag {
+    font-size: 11px;
+    padding: 3px 7px;
+    border-radius: 20px;
+    color: white;
+    margin-right: 8px;
+}
+
+/* Colors */
+.define { border-color:#2ecc71;}
+.derive { border-color:#e67e22;}
+.numerical { border-color:#e74c3c;}
+.theory { border-color:#3498db;}
+.compare { border-color:#9b59b6;}
+.design { border-color:#16a085;}
+
+.define-tag{background:#2ecc71;}
+.derive-tag{background:#e67e22;}
+.numerical-tag{background:#e74c3c;}
+.theory-tag{background:#3498db;}
+.compare-tag{background:#9b59b6;}
+.design-tag{background:#16a085;}
+</style>
+
+<script>
+function toggleContent(id){
+    let x=document.getElementById(id);
+    x.style.display = (x.style.display==="block") ? "none" : "block";
+}
+</script>
+
+</head>
+
+<body>
+
+<header>
+<h1>📡 GTU PYQ Dashboard</h1>
+<p>Antennas & Propagation (3161003)</p>
+</header>
+
+<div class="container">
+
+<!-- CH 1 -->
+<div class="card">
+<div class="chapter-title">Chapter 1: Basic Antenna Concepts</div>
+<button onclick="toggleContent('c1')">Toggle</button>
+<div id="c1" class="content">
+
+<div class="question define"><span class="tag define-tag">DEFINE</span>Define antenna in different ways.</div>
+<div class="question theory"><span class="tag theory-tag">THEORY</span>Justify: Antenna is a transitional structure.</div>
+
+<div class="question theory"><span class="tag theory-tag">THEORY</span>Explain various types of antennas with applications.</div>
+<div class="question theory"><span class="tag theory-tag">THEORY</span>Classify antennas based on radiation patterns.</div>
+<div class="question theory"><span class="tag theory-tag">THEORY</span>List types of antennas based on radiation pattern.</div>
+
+<div class="question derive"><span class="tag derive-tag">DERIVE</span>Explain radiation mechanism of dipole and two-wire.</div>
+<div class="question derive"><span class="tag derive-tag">DERIVE</span>Derive condition for antenna to act as radiator.</div>
+
+<div class="question compare"><span class="tag compare-tag">COMPARE</span>Isotropic vs Omnidirectional radiator.</div>
+
+<div class="question derive"><span class="tag derive-tag">DERIVE</span>Radiation intensity of isotropic radiator.</div>
+
+</div>
+</div>
+
+<!-- CH 2 -->
+<div class="card">
+<div class="chapter-title">Chapter 2: Radiation of Electric Dipole</div>
+<button onclick="toggleContent('c2')">Toggle</button>
+<div id="c2" class="content">
+
+<div class="question derive"><span class="tag derive-tag">DERIVE</span>Derive Eθ and Hφ of short dipole.</div>
+<div class="question derive"><span class="tag derive-tag">DERIVE</span>Find ratio of Eθ and Hφ using Maxwell’s equations.</div>
+<div class="question derive"><span class="tag derive-tag">DERIVE</span>Derive fields using retarded current.</div>
+
+<div class="question derive"><span class="tag derive-tag">DERIVE</span>Far-field of half-wave dipole.</div>
+<div class="question derive"><span class="tag derive-tag">DERIVE</span>Radiation resistance of λ/2 dipole.</div>
+
+<div class="question derive"><span class="tag derive-tag">DERIVE</span>Far-field of monopole antenna.</div>
+
+<div class="question theory"><span class="tag theory-tag">THEORY</span>Antenna feeding methods.</div>
+
+<div class="question theory"><span class="tag theory-tag">THEORY</span>Reciprocity theorem (state & prove).</div>
+
+<div class="question numerical"><span class="tag numerical-tag">NUMERICAL</span>Distance where radiation field equals induction field.</div>
+
+</div>
+</div>
+
+<!-- CH 3 -->
+<div class="card">
+<div class="chapter-title">Chapter 3: Antenna Parameters</div>
+<button onclick="toggleContent('c3')">Toggle</button>
+<div id="c3" class="content">
+
+<div class="question define"><span class="tag define-tag">DEFINE</span>HPBW & FNBW.</div>
+<div class="question define"><span class="tag define-tag">DEFINE</span>Radiation intensity & beam solid angle.</div>
+<div class="question define"><span class="tag define-tag">DEFINE</span>Radiation efficiency.</div>
+<div class="question define"><span class="tag define-tag">DEFINE</span>Effective length & aperture.</div>
+<div class="question define"><span class="tag define-tag">DEFINE</span>Directivity & gain.</div>
+<div class="question define"><span class="tag define-tag">DEFINE</span>Polarization types.</div>
+
+<div class="question derive"><span class="tag derive-tag">DERIVE</span>Relation between aperture & directivity.</div>
+<div class="question derive"><span class="tag derive-tag">DERIVE</span>Friis transmission formula.</div>
+<div class="question derive"><span class="tag derive-tag">DERIVE</span>Directivity of infinitesimal dipole = 1.76 dB.</div>
+
+<div class="question theory"><span class="tag theory-tag">THEORY</span>Field zones (near, Fresnel, far).</div>
+<div class="question theory"><span class="tag theory-tag">THEORY</span>Retarded effect.</div>
+
+<div class="question numerical"><span class="tag numerical-tag">NUMERICAL</span>Directivity of circular aperture.</div>
+<div class="question numerical"><span class="tag numerical-tag">NUMERICAL</span>Gain using HPBW.</div>
+<div class="question numerical"><span class="tag numerical-tag">NUMERICAL</span>Power reflection from impedance mismatch.</div>
+
+</div>
+</div>
+
+<!-- CH 5 -->
+<div class="card">
+<div class="chapter-title">Chapter 5: Loop Antenna</div>
+<button onclick="toggleContent('c5')">Toggle</button>
+<div id="c5" class="content">
+
+<div class="question theory"><span class="tag theory-tag">THEORY</span>Working principle & geometry.</div>
+
+<div class="question derive"><span class="tag derive-tag">DERIVE</span>Field components of loop antenna.</div>
+<div class="question derive"><span class="tag derive-tag">DERIVE</span>Far-field of circular loop.</div>
+
+<div class="question compare"><span class="tag compare-tag">COMPARE</span>Loop vs short dipole.</div>
+
+<div class="question derive"><span class="tag derive-tag">DERIVE</span>Directivity same as dipole.</div>
+
+<div class="question numerical"><span class="tag numerical-tag">NUMERICAL</span>Radiation resistance (λ/25 loop).</div>
+
+<div class="question theory"><span class="tag theory-tag">THEORY</span>Applications of loop antenna.</div>
+
+</div>
+</div>
+
+<!-- CH 6 -->
+<div class="card">
+<div class="chapter-title">Chapter 6: Helical Antenna</div>
+<button onclick="toggleContent('c6')">Toggle</button>
+<div id="c6" class="content">
+
+<div class="question theory"><span class="tag theory-tag">THEORY</span>Geometry with dimensions.</div>
+
+<div class="question define"><span class="tag define-tag">DEFINE</span>Pitch angle & axial ratio.</div>
+
+<div class="question theory"><span class="tag theory-tag">THEORY</span>Axial mode.</div>
+<div class="question theory"><span class="tag theory-tag">THEORY</span>Normal mode.</div>
+
+<div class="question design"><span class="tag design-tag">DESIGN</span>Practical design considerations.</div>
+
+</div>
+</div>
+
+<!-- CH 15 -->
+<div class="card">
+<div class="chapter-title">Chapter 15: Radio Wave Propagation</div>
+<button onclick="toggleContent('c15')">Toggle</button>
+<div id="c15" class="content">
+
+<div class="question theory"><span class="tag theory-tag">THEORY</span>Ground, Sky & Space wave propagation.</div>
+
+<div class="question theory"><span class="tag theory-tag">THEORY</span>Ionosphere layers with diagram.</div>
+
+<div class="question define"><span class="tag define-tag">DEFINE</span>Virtual height.</div>
+<div class="question define"><span class="tag define-tag">DEFINE</span>MUF.</div>
+<div class="question define"><span class="tag define-tag">DEFINE</span>Skip distance & skip zone.</div>
+
+<div class="question theory"><span class="tag theory-tag">THEORY</span>Duct propagation.</div>
+<div class="question theory"><span class="tag theory-tag">THEORY</span>Super refraction.</div>
+<div class="question theory"><span class="tag theory-tag">THEORY</span>Multi-hop propagation.</div>
+
+</div>
+</div>
+
+</div>
+
+</body>
+</html>
